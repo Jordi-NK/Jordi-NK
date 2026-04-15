@@ -73,7 +73,7 @@ A Unity-based game inspired by my school with character customization and skill 
 
 ## 🤝 Let’s Connect
 
--📧 Email: jordienk26@gmail.com  
+-📧 Email: jordienk26@gmail.com  or jordienk156@gmail.com
 
 -📷 Instagram: dnd_jordi
 
