@@ -60,13 +60,7 @@ A Unity-based game inspired by my school with character customization and skill 
 
 ---
 
-## 📈 GitHub Stats
 
-![Jordi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Glithced&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Glithced&layout=compact&theme=github_dark)
-
----
 
 ## 🎯 Current Goals
 
